@@ -58,7 +58,7 @@ Install VLC from VLC repository by performing a distribution change and allowing
 
 This script shall install necessary components and applications to control peripheral lighting.
 
-### IMPORTANT NOTE
+## IMPORTANT NOTE
 
 1. The script used is defaulted to AMD configurations. I have **NOT** tested the Intel configurations.
 
@@ -66,7 +66,7 @@ This script shall install necessary components and applications to control perip
 
 3. If there are other LED controllers that are not loading the profile during startup, additional entries will need to be added **manually**.
 
-## Personalize.sh
+# Personalize.sh
 
 This is a set of commands which shall install `kvantum-themes` package, install the MacSonoma theme by VinceLiuice: https://github.com/vinceliuice/MacSonoma-kde
 
