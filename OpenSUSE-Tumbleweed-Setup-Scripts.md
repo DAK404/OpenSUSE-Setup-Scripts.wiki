@@ -54,7 +54,7 @@ Install VLC from VLC repository by performing a distribution change and allowing
 
 * If there are any applications that one needs to add or remove to the list, please do so! This is my configuration, please adapt it to your needs!
 
-## OpenRGB.sh
+# OpenRGB.sh
 
 This script shall install necessary components and applications to control peripheral lighting.
 
