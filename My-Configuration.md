@@ -71,6 +71,6 @@ To install the OS, the following steps are undertaken:
 
     5. reboot again for changes to be applied
 
-## Note:
+## Note
 
 If an option available is not changed, it means that the default value is used.
