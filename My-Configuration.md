@@ -9,7 +9,7 @@ To install the OS, the following steps are undertaken:
 
     1. It may need to be noted that, sometimes, the installer will need to download a newer version of the image. When it does so, the display shall go blank while the installer continues.
 
-    2. To fix this issue, boot to the installation medium and highlight the option `Install`. After that, press `e` and after `linuxefi /boot/x86_64/loader/linux splash=silent` add the argument `nomodeset`. This should help in enabling the display.
+    2. To fix this issue, boot to the installation medium and highlight the option `Install`. After that, press `e` and after `linuxefi /boot/x86_64/loader/linux splash=silent` add the argument `nomodeset`. This should help in enabling the display during setup.
 
 2. Agree to the License, activate online repositories.
 
