@@ -4,17 +4,17 @@ The setup scripts shall help in installing tools, applications, utilities and co
 
 The following shall detail on what each script does.
 
-## GigabyteDesktop_Sleep_Fix.sh
+# GigabyteDesktop_Sleep_Fix.sh
 
 A few Gigabyte motherboards have an issue with Linux where the system cannot enter the sleep state. To fix this, a workaround service is created to put the system to sleep state. The entire discussion and details of it is in this reddit thread:
 
 https://www.reddit.com/r/gigabyte/comments/p5ewjn/b550i_pro_ax_f13_bios_sleep_issue_on_linux/?rdt=52322
 
-### Note
+## Note
 
 PLEASE **DO NOT RUN** THIS SCRIPT IF YOU DO NOT FACE ANY ISSUES RELATING TO SLEEP/WAKE UP ON YOUR SYSTEM!
 
-## OpenSUSE_Installation.sh
+# OpenSUSE_Installation.sh
 
 This script shall add external repositories, install applications and add an alias `autoremove` to remove any unneeded packages.
 
@@ -47,6 +47,12 @@ Install VLC from VLC repository by performing a distribution change and allowing
 8. Install `autoremove` alias
 
 9. Remove any unneeded packages
+
+## NOTE
+
+* For step 4, should you not want Packman repository to be disabled, please comment that line out.
+
+* If there are any applications that one needs to add or remove to the list, please do so! This is my configuration, please adapt it to your needs!
 
 ## OpenRGB.sh
 
