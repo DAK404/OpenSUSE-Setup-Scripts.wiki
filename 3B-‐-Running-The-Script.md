@@ -76,3 +76,22 @@ The `OpenSUSE_Installation.sh` script accepts arguments to perform additional in
 | personalize       | Installs themes, sound themes and wallpapers                       |
 | remove-flatpak    | Removes flatpak and flatpak applications                           |
 
+# Running Other Scripts
+
+To run the other scripts, please use the following syntax:
+
+Online Mode:
+
+```
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/DAK404/OpenSUSE-Setup-Scripts/main/<SCRIPT_NAME>.sh)"
+```
+
+Offline Mode:
+
+```
+sh <SCRIPT_NAME>.sh
+```
+
+> [!NOTE]
+> 
+> Substitute `<SCRIPT_NAME>` with a valid script name.
